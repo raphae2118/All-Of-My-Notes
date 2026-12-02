@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "[\"course\":אינפי",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -53,6 +53,6 @@
   "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 500,
-  "scale": 0.02664985316322189,
+  "scale": 0.02573353463630113,
   "close": false
 }
